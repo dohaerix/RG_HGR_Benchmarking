@@ -1,5 +1,4 @@
-# The HRI-15 dataset and the model code will be released soon. 
-
+# The HRI-15 dataset and source code will be released soon.
 RG-HGR: Trust-Aware Hand Gesture Recognition Under Missing Landmarks for Safe Robot Manipulation
 
 > [!IMPORTANT]
