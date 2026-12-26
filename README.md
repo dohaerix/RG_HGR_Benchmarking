@@ -161,4 +161,4 @@ Accuracy SD, Coverage, FTR and the full set of M and O columns are given for HRI
 
 ## Citation
 
-Citation details will be added after the review process.
+Citation details will be added after the peer review process is completed.
