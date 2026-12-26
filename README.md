@@ -1,7 +1,8 @@
-# RG-HGR: Trust-Aware Hand Gesture Recognition Under Missing Landmarks for Safe Robot Manipulation
+# The HRI-15 dataset and the model code will be released soon. 
+
+RG-HGR: Trust-Aware Hand Gesture Recognition Under Missing Landmarks for Safe Robot Manipulation
 
 > [!IMPORTANT]
-> **The HRI-15 dataset and the model code will be released soon.**
 > Until then, this repository provides the benchmark results and sample clips of all 15 gestures.
 
 RG-HGR is a reliability-guided graph–Mamba framework that recognizes dynamic hand gestures and turns them into robot commands. Hand trackers often lose landmarks because of self-occlusion, motion blur or changing light, yet a standard classifier still returns a confident command. RG-HGR estimates how far each landmark can be trusted, carries that trust through the whole network, and lets the robot move only when the evidence is sufficient.
