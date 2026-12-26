@@ -51,25 +51,25 @@ Click a clip to open it in full size.
 
 <table>
   <tr>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Drop.gif"><img src="assets/gestures/Drop.gif" width="140" alt="Drop gesture"></a><br><b>Drop</b><br><small>Release the object at the target</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Emergency_Calling.gif"><img src="assets/gestures/Emergency_Calling.gif" width="140" alt="Emergency Calling gesture"></a><br><b>Emergency Calling</b><br><small>Raise an alert or stop the robot (two hands)</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Flip.gif"><img src="assets/gestures/Flip.gif" width="140" alt="Flip gesture"></a><br><b>Flip</b><br><small>Flip the object to the other face</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Pick.gif"><img src="assets/gestures/Pick.gif" width="140" alt="Pick gesture"></a><br><b>Pick</b><br><small>Grasp and pick up an object</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Pick_And_Pour.gif"><img src="assets/gestures/Pick_And_Pour.gif" width="140" alt="Pick and Pour gesture"></a><br><b>Pick and Pour</b><br><small>Pick up a container and pour</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Drop.gif"><img src="assets/gestures/Drop.gif" width="140" alt="Drop gesture"></a><br><b>Drop</b><br><small>Release the object at the target</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Emergency_Calling.gif"><img src="assets/gestures/Emergency_Calling.gif" width="140" alt="Emergency Calling gesture"></a><br><b>Emergency Calling</b><br><small>Raise an alert or stop the robot (two hands)</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Flip.gif"><img src="assets/gestures/Flip.gif" width="140" alt="Flip gesture"></a><br><b>Flip</b><br><small>Flip the object to the other face</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Pick.gif"><img src="assets/gestures/Pick.gif" width="140" alt="Pick gesture"></a><br><b>Pick</b><br><small>Grasp and pick up an object</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Pick_And_Pour.gif"><img src="assets/gestures/Pick_And_Pour.gif" width="140" alt="Pick and Pour gesture"></a><br><b>Pick and Pour</b><br><small>Pick up a container and pour</small></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Pick_and_Give.gif"><img src="assets/gestures/Pick_and_Give.gif" width="140" alt="Pick and Give gesture"></a><br><b>Pick and Give</b><br><small>Hand an object to the person</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Pick_and_Place.gif"><img src="assets/gestures/Pick_and_Place.gif" width="140" alt="Pick and Place gesture"></a><br><b>Pick and Place</b><br><small>Place an object at a given location</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Push.gif"><img src="assets/gestures/Push.gif" width="140" alt="Push gesture"></a><br><b>Push</b><br><small>Push the object along the surface</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Receive.gif"><img src="assets/gestures/Receive.gif" width="140" alt="Receive gesture"></a><br><b>Receive</b><br><small>Receive an object from the person</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Rotate.gif"><img src="assets/gestures/Rotate.gif" width="140" alt="Rotate gesture"></a><br><b>Rotate</b><br><small>Rotate the object or end-effector</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Pick_and_Give.gif"><img src="assets/gestures/Pick_and_Give.gif" width="140" alt="Pick and Give gesture"></a><br><b>Pick and Give</b><br><small>Hand an object to the person</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Pick_and_Place.gif"><img src="assets/gestures/Pick_and_Place.gif" width="140" alt="Pick and Place gesture"></a><br><b>Pick and Place</b><br><small>Place an object at a given location</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Push.gif"><img src="assets/gestures/Push.gif" width="140" alt="Push gesture"></a><br><b>Push</b><br><small>Push the object along the surface</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Receive.gif"><img src="assets/gestures/Receive.gif" width="140" alt="Receive gesture"></a><br><b>Receive</b><br><small>Receive an object from the person</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Rotate.gif"><img src="assets/gestures/Rotate.gif" width="140" alt="Rotate gesture"></a><br><b>Rotate</b><br><small>Rotate the object or end-effector</small></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Swipe_Left.gif"><img src="assets/gestures/Swipe_Left.gif" width="140" alt="Swipe Left gesture"></a><br><b>Swipe Left</b><br><small>Move leftward in the task frame</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Swipe_Right.gif"><img src="assets/gestures/Swipe_Right.gif" width="140" alt="Swipe Right gesture"></a><br><b>Swipe Right</b><br><small>Move rightward in the task frame</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Task_Compeletion.gif"><img src="assets/gestures/Task_Compeletion.gif" width="140" alt="Task Completion gesture"></a><br><b>Task Completion</b><br><small>Acknowledge task completion (two hands)</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Wave.gif"><img src="assets/gestures/Wave.gif" width="140" alt="Wave gesture"></a><br><b>Wave</b><br><small>Start interaction with the robot</small></td>
-    <td align="center" valign="top" width="20%"><a href="Gesture_Classification/Wipe.gif"><img src="assets/gestures/Wipe.gif" width="140" alt="Wiping gesture"></a><br><b>Wiping</b><br><small>Wipe the table surface (two hands)</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Swipe_Left.gif"><img src="assets/gestures/Swipe_Left.gif" width="140" alt="Swipe Left gesture"></a><br><b>Swipe Left</b><br><small>Move leftward in the task frame</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Swipe_Right.gif"><img src="assets/gestures/Swipe_Right.gif" width="140" alt="Swipe Right gesture"></a><br><b>Swipe Right</b><br><small>Move rightward in the task frame</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Task_Compeletion.gif"><img src="assets/gestures/Task_Compeletion.gif" width="140" alt="Task Completion gesture"></a><br><b>Task Completion</b><br><small>Acknowledge task completion (two hands)</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Wave.gif"><img src="assets/gestures/Wave.gif" width="140" alt="Wave gesture"></a><br><b>Wave</b><br><small>Start interaction with the robot</small></td>
+    <td align="center" valign="top" width="20%"><a href="Gesture_Representation/Wipe.gif"><img src="assets/gestures/Wipe.gif" width="140" alt="Wiping gesture"></a><br><b>Wiping</b><br><small>Wipe the table surface (two hands)</small></td>
   </tr>
 </table>
 
@@ -120,9 +120,15 @@ Both public datasets were converted to the same 42-landmark format, so these num
 ## Real-robot experiments
 
 <p align="center">
-  <img src="assets/hri15_gesture_sequences.png" width="90%" alt="Gesture sequences performed by the operator during the real-time robot trials">
+  <a href="assets/Wipe_blue_tshirt.pdf"><img src="assets/Wipe_blue_tshirt.png" width="90%" alt="Wiping gesture performed by the operator"></a>
   <br>
-  <em>Gesture sequences performed by the operator in the real-time trials. Each strip runs from left to right.</em>
+  <em>(a) Wiping gesture performed by the operator, from left to right.</em>
+</p>
+
+<p align="center">
+  <a href="assets/Robot%20execution%20for%20wipe.pdf"><img src="assets/Robot_execution_for_wipe.png" width="90%" alt="Kinova Gen3 arm wiping the table"></a>
+  <br>
+  <em>(b) Corresponding Kinova Gen3 execution through ATRN after an Execute decision, from left to right.</em>
 </p>
 
 Each of the 15 commands was tried five times on a Kinova Gen3 arm mounted on a mobile base. A trial counts as a success only if the gesture is recognized and the robot completes the task. Of the 75 trials, 58 succeeded (77.3%). Seven failures came from gesture recognition and ten from robot execution: missed object detections, depth errors at the grasp point, and arm singularities.
@@ -131,7 +137,7 @@ Each of the 15 commands was tried five times on a Kinova Gen3 arm mounted on a m
 
 ```text
 RG_HGR_Benchmarking/
-├── Gesture_Classification/    Sample clip of each HRI-15 gesture
+├── Gesture_Representation/    Sample clip of each HRI-15 gesture
 ├── HRI-15/
 │   ├── overall.csv            All metrics of the nine methods
 │   ├── RG-HGR/                Plots of the proposed method
