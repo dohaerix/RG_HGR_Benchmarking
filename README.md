@@ -126,7 +126,7 @@ Both public datasets were converted to the same 42-landmark format, so these num
 </p>
 
 <p align="center">
-  <a href="assets/Robot%20execution%20for%20wipe.pdf"><img src="assets/Robot execution for wipe.pdf" width="90%" alt="Kinova Gen3 arm wiping the table"></a>
+  <a href="assets/Robot%20execution%20for%20wipe.pdf"><img src="assets/Robot_execution_for_wipe.png" width="90%" alt="Kinova Gen3 arm wiping the table"></a>
   <br>
   <em>(b) Corresponding Kinova Gen3 execution through ATRN after an Execute decision, from left to right.</em>
 </p>
