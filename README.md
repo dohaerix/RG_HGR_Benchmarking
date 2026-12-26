@@ -46,7 +46,7 @@ HRI-15 is a dynamic hand gesture dataset in which every gesture is tied to a rob
 | Sequence length | 150 frames, recorded at 30 frames/s |
 | Split (train / validation / test) | 4,200 / 900 / 900, subject-dependent |
 
-### Gestures and robot commands
+### Gesture commands for Robot manipulation task execution
 
 Click a clip to open it in full size.
 
